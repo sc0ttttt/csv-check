@@ -1,0 +1,6 @@
+{
+  "required_columns": ["order_id", "customer", "order_date"],
+  "date_columns": {"order_date": "%Y-%m-%d"},
+  "duplicate_key": ["order_id"],
+  "check_duplicates": true
+}
